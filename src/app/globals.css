@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #fff7ed;
+  --color-brand-100: #ffedd5;
+  --color-brand-200: #fed7aa;
+  --color-brand-300: #fdba74;
+  --color-brand-400: #fb923c;
+  --color-brand-500: #f97316;
+  --color-brand-600: #ea580c;
+  --color-brand-700: #c2410c;
+  --color-brand-800: #9a3412;
+  --color-brand-900: #7c2d12;
+  --color-ink: #1c1917;
+  --color-muted: #57534e;
+  --font-sans: var(--font-poppins), var(--font-deva), var(--font-guj), var(--font-beng), var(--font-taml), var(--font-telu), var(--font-knda), var(--font-mlym), var(--font-guru), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: var(--color-ink);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.prose-legal h2 {
+  @apply mt-10 mb-3 text-xl font-semibold text-ink;
+}
+.prose-legal h3 {
+  @apply mt-6 mb-2 text-lg font-semibold text-ink;
+}
+.prose-legal p,
+.prose-legal li {
+  @apply leading-7 text-muted;
+}
+.prose-legal ul {
+  @apply my-3 list-disc space-y-1 pl-6;
+}
+.prose-legal a {
+  @apply text-brand-700 underline underline-offset-2;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-rise {
+  animation: rise 0.35s ease-out both;
+}
